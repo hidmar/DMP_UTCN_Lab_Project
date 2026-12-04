@@ -3,7 +3,7 @@
 **Project Title:** Autonomous Environment-Scanning Smart Car with IR Override
 
 ## Overview
-A 2WD robotic vehicle built on an Arduino UNO platform, capable of both autonomous navigation and manual remote operation. The system utilizes an ultrasonic distance sensor mounted on a 180-degree servo motor to dynamically scan its surroundings, evaluate clear paths, and determine the optimal trajectory to avoid collisions in real time. Users can seamlessly take over control at any point via an infrared remote, while an onboard LCD provides continuous feedback on the vehicle's operating state and proximity readings.
+A 2WD robotic vehicle built on an Arduino UNO, capable of both autonomous navigation and manual remote operation. The system utilizes an ultrasonic distance sensor mounted on a 180-degree servo motor to dynamically scan its surroundings, evaluate clear paths, and determine the optimal trajectory to avoid collisions in real time. Users can seamlessly take over control at any point via an infrared remote, while an onboard LCD provides continuous feedback on the vehicle's operating state and proximity readings.
 
 ## Hardware Architecture
 - **Core Controller:** Arduino UNO (CH340) paired with an expansion Sensor Shield for streamlined cable routing and modular peripheral connections.
